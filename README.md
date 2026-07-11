@@ -1,9 +1,7 @@
 # build-nanogpt
 
 A from-scratch reproduction of GPT-2's architecture, tokenizer, training
-recipe, and eval — re-implementing
-[karpathy/build-nanogpt](https://github.com/karpathy/build-nanogpt) in a
-form that's actually runnable and verifiable on a laptop, without a
+recipe, and eval runnable and verifiable on a laptop, without a
 multi-GPU cloud box.
 
 The original trains real GPT-2 (124M) on 10B real tokens in "~1hr and ~$10"
