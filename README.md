@@ -1,18 +1,20 @@
 # build-nanogpt
 
 A from-scratch reproduction of GPT-2's architecture, tokenizer, training
-recipe, and eval runnable and verifiable on a laptop, without a
-multi-GPU cloud box.
+recipe, and eval, in a form that's actually runnable and verifiable on a
+laptop, without a multi-GPU cloud box.
 
-The original trains real GPT-2 (124M) on 10B real tokens in "~1hr and ~$10"
-on a cloud GPU box. This repo doesn't claim to have replicated that run —
-it reproduces the same architecture, tokenizer, dataset, and training
-recipe faithfully, and verifies correctness two ways that don't need a
-GPU cluster: loading real GPT-2 weights into this implementation, and
-running the full pipeline end-to-end at a scale that finishes on a laptop.
-See [DESIGN.md](DESIGN.md) for exactly what's real vs. intentionally
-scaled down, and for a real bug (an 8-hour hang) found and fixed while
-testing this.
+Real GPT-2 (124M) trained on 10B real tokens normally takes "~1hr and
+~$10" on a cloud GPU box. This repo doesn't claim to have replicated that
+run — it reproduces the same architecture, tokenizer, dataset, and
+training recipe faithfully, and verifies correctness two ways that don't
+need a GPU cluster: loading real GPT-2 weights into this implementation,
+and running the full pipeline end-to-end at a scale that finishes on a
+laptop. See [DESIGN.md](DESIGN.md) for exactly what's real vs.
+intentionally scaled down, and for a real bug (an 8-hour hang) found and
+fixed while testing this.
+
+*Inspired by [karpathy/build-nanogpt](https://github.com/karpathy/build-nanogpt).*
 
 ## Setup
 
